@@ -110,7 +110,7 @@ tailwind.config = {
 
 **Navigation**
 - Sticky navigation bar with blur backdrop effect
-- Logo with animated infinity icon (10s rotation)
+- Logo is the flame-and-lotus mark plus wordmark from `assets/` (light wordmark variant for dark mode), in both nav and footer
 - Links navigate between pages: Home, About, Platforms, Contact
 - Active page is highlighted with `text-primary font-semibold` classes
 - Dark mode toggle button in navigation
